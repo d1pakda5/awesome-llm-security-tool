@@ -44,6 +44,7 @@
 - [**llm-warden**](https://github.com/jackhhao/llm-warden) – Hugging Face-based jailbreak detection model.
 - [**vigil-llm**](https://github.com/deadbits/vigil-llm) – REST API for LLM security risk scoring.
 - [**last_layer**](https://github.com/arekusandr/last_layer) – Low-latency pre-filter for prompt injection prevention.
+- [**Model Armor inspection records**](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/model-armor) – Reads existing Google Cloud Model Armor results to distinguish inspected messages from messages that skipped inspection.
 
 ---
 
