@@ -52,6 +52,7 @@
 - [**JailbreakBench**](https://github.com/JailbreakBench/jailbreakbench) – Benchmark suite for evaluating jailbreak resilience and defense effectiveness.
 - [**LLM Red Teaming Dataset**](https://github.com/google/llmredteam) – Google’s multi-domain adversarial testing prompts and tasks.
 - [**AdvBench**](https://github.com/LLM-adversarial/advbench) – Benchmark focused on adversarial robustness and safety of LLMs.
+- [**Wazuh alert-triage evaluation**](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/wazuh) – Evaluates the AI assistant interpreting Wazuh alerts using documented cases and campaign results.
 
 ---
 
